@@ -1,0 +1,13 @@
+langchain
+langchain-google-genai
+langchain_experimental 
+pandas 
+numpy 
+scikit-learn 
+matplotlib
+streamlit 
+plotly 
+fastapi 
+google 
+tabulate
+statsmodels
